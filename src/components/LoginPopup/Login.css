@@ -1,0 +1,58 @@
+.Login_Popup{
+    position: absolute;
+    z-index: 1;
+    width:100%;
+    height: 100%;
+    background-color: #00000090;
+    display: grid;
+}
+
+.Login_Form{
+    place-self: center;
+    width: max(23vw,330px);
+    color: #808080;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap:25px;
+    padding:25px 30px;
+    border-radius: 8px;
+    font-size: 14px;
+    animation: fadeIN 0.5s;
+}
+
+.Login_Popup_Title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #000;
+}
+
+.Login_Popup_Title img{
+    width: 16px;
+    cursor: pointer;
+
+}
+
+.login_Input{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login_Input input{
+    padding: 10px;
+    border: 1px solid #808080;
+    border-radius: 4px;
+    outline: none;
+}
+
+.Login_Form button{
+    padding: 10px;
+    border: none;
+    background-color: #ff0000;
+    color: white;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
